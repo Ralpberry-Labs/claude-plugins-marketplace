@@ -1,0 +1,9 @@
+{
+  "name": "work-log",
+  "version": "1.0.0",
+  "description": "Private per-project log of what Claude completed each turn, plus a standup skill that summarizes it.",
+  "author": { "name": "Ralpberry Labs", "url": "https://github.com/Ralpberry-Labs" },
+  "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+  "license": "MIT",
+  "keywords": ["productivity", "standup", "journal", "hooks"]
+}

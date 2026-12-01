@@ -1,0 +1,27 @@
+{
+  "name": "ralpberry-plugins",
+  "description": "Small, useful Claude Code plugins from Ralpberry Labs: a bash safety guard, commit and PR writing skills, a work log with standup summaries, and a test gate.",
+  "owner": { "name": "Ralpberry Labs", "url": "https://github.com/Ralpberry-Labs" },
+  "plugins": [
+    {
+      "name": "bash-guard",
+      "source": "./plugins/bash-guard",
+      "description": "PreToolUse hook that blocks destructive shell commands (rm -rf /, force-push to main, curl | sh, disk writes) with per-project extra rules."
+    },
+    {
+      "name": "commit-craft",
+      "source": "./plugins/commit-craft",
+      "description": "Skills for Conventional Commits messages and pull request descriptions written from the real diff."
+    },
+    {
+      "name": "work-log",
+      "source": "./plugins/work-log",
+      "description": "Keeps a private per-project log of what Claude finished each turn, and a /work-log:standup skill that turns it into a standup update."
+    },
+    {
+      "name": "test-gate",
+      "source": "./plugins/test-gate",
+      "description": "Stop hook that runs your tests before Claude ends a turn and sends failures back, plus a read-only test-fixer subagent."
+    }
+  ]
+}

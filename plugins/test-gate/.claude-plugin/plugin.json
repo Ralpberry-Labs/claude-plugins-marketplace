@@ -1,0 +1,9 @@
+{
+  "name": "test-gate",
+  "version": "1.0.0",
+  "description": "Runs your tests when Claude tries to finish a turn after editing code, and sends failures back so it keeps working.",
+  "author": { "name": "Ralpberry Labs", "url": "https://github.com/Ralpberry-Labs" },
+  "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+  "license": "MIT",
+  "keywords": ["testing", "hooks", "quality", "ci"]
+}

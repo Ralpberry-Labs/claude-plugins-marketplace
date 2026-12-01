@@ -1,0 +1,9 @@
+{
+  "name": "bash-guard",
+  "version": "1.0.0",
+  "description": "Blocks destructive shell commands before they run. Extend per project with .claude/bash-guard.json.",
+  "author": { "name": "Ralpberry Labs", "url": "https://github.com/Ralpberry-Labs" },
+  "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+  "license": "MIT",
+  "keywords": ["security", "hooks", "bash", "safety"]
+}

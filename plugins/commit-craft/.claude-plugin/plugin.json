@@ -1,0 +1,9 @@
+{
+  "name": "commit-craft",
+  "version": "1.0.0",
+  "description": "Write Conventional Commits messages and pull request descriptions from the real diff.",
+  "author": { "name": "Ralpberry Labs", "url": "https://github.com/Ralpberry-Labs" },
+  "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+  "license": "MIT",
+  "keywords": ["git", "commits", "pull-requests", "conventional-commits"]
+}
